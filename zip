@@ -1,0 +1,9 @@
+my-zip-app/
+├── .gitignore              # Git exclusions
+├── package.json            # Dependencies
+├── vercel.json             # Vercel config
+├── README.md               # Documentation
+├── api/
+│   └── create-zip.js       # Serverless backend
+└── public/
+    └── index.html          # Frontend UI
